@@ -270,7 +270,7 @@ Audiometer sa sprístupňuje na trhu podľa osobitného predpisu a následne ove
 
 Príloha č. 55 „Meracie mikrofóny“ (obsah v prílohe PDF) upravuje meracie mikrofóny na meranie akustického tlaku alebo hladiny akustického tlaku, ktoré sú základnou súčasťou zvukomerov a iných akustických meracích reťazcov.
 
-Mikrofón podlieha schváleniu typu a prvotnému overeniu a počas používania následnému overeniu; po overení sa označí overovacou značkou. Príloha obsahuje pojmy, technické a metrologické požiadavky, nápisy a značky, metódy technických skúšok a metódy skúšania pri overení. Podľa prílohy č. 1 (položka 6.6) je čas platnosti overenia jeden rok. Príloha sa uplatňuje spolu s prílohami č. 52 a 53.
+Mikrofón podlieha schváleniu typu a prvotnému overeniu a počas používania následnému overeniu; po overení sa označí overovacou značkou. Príloha je členená do siedmich bodov: po vymedzení meradiel nasledujú pojmy, technické požiadavky, metrologické požiadavky, nápisy a značky, metódy technických skúšok pri schvaľovaní typu a metódy skúšania pri prvotnom a následnom overení. Podľa prílohy č. 1 (položka 6.6) je čas platnosti overenia jeden rok. Príloha sa uplatňuje spolu s prílohami č. 52 a 53.
 
 ### Príloha č. 56 k vyhláške č. 161/2019 Z. z.
 
@@ -300,7 +300,7 @@ Príloha obsahuje pojmy, technické a metrologické požiadavky, nápisy a znač
 
 Príloha č. 58 „Vibračné hustomery na kvapaliny a plyny“ (obsah v prílohe PDF) upravuje vibračné hustomery prietokového typu na meranie hustoty kvapalín a plynov. Na rozdiel od sklených hustomerov podľa prílohy č. 56 merajú hustotu kontinuálne v potrubí.
 
-Vibračný hustomer podlieha schváleniu typu a prvotnému overeniu a počas používania následnému overeniu s rovnakým postupom; po overení sa označí overovacou značkou a vydá sa doklad o overení. Príloha obsahuje pojmy, technické a metrologické požiadavky, nápisy a značky, metódy technických skúšok a metódy skúšania pri overení. Podľa prílohy č. 1 (položka 7.1.5) je čas platnosti overenia jeden rok.
+Vibračný hustomer podlieha schváleniu typu a prvotnému overeniu a počas používania následnému overeniu s rovnakým postupom; po overení sa označí overovacou značkou a vydá sa doklad o overení. Okrem vymedzenia meradiel tvoria jej obsah pojmy, samostatne upravené technické a metrologické požiadavky, požiadavky na nápisy a značky a dvojica skúšobných častí – technické skúšky pri schvaľovaní typu a skúšanie pri prvotnom a následnom overení. Podľa prílohy č. 1 (položka 7.1.5) je čas platnosti overenia jeden rok.
 
 ### Príloha č. 59 k vyhláške č. 161/2019 Z. z.
 
@@ -350,7 +350,7 @@ Analyzátor podlieha schváleniu typu a prvotnému overeniu a počas používani
 
 Príloha č. 63 „Plynové chromatografy na zemný plyn“ (obsah v prílohe PDF) upravuje procesné a laboratórne plynové chromatografy na meranie chemického zloženia zemného plynu, určenie jeho energetickej hodnoty a relatívnej hustoty. Energetická hodnota slúži na výpočet množstva energie obsiahnutej v plyne, a teda na fakturáciu.
 
-Chromatograf podlieha schváleniu typu a prvotnému overeniu a počas používania následnému overeniu; po overení sa označí overovacou značkou a vydá sa doklad o overení. Príloha obsahuje pojmy, technické a metrologické požiadavky, nápisy a značky, metódy technických skúšok a metódy skúšania pri overení. Podľa prílohy č. 1 (položka 7.4.3) je čas platnosti overenia jeden rok. Spolu s plynomermi (príloha č. 26) a prepočítavačmi (príloha č. 27) tvorí reťazec meraní, z ktorého vychádza vyúčtovanie dodávky plynu.
+Chromatograf podlieha schváleniu typu a prvotnému overeniu a počas používania následnému overeniu; po overení sa označí overovacou značkou a vydá sa doklad o overení. Štruktúra prílohy zodpovedá ostatným technickým prílohám: pojmy, technické a metrologické požiadavky, nápisy a značky, technické skúšky pri schvaľovaní typu a záverečný bod o metódach skúšania pri overení. Podľa prílohy č. 1 (položka 7.4.3) je čas platnosti overenia jeden rok. Spolu s plynomermi (príloha č. 26) a prepočítavačmi (príloha č. 27) tvorí reťazec meraní, z ktorého vychádza vyúčtovanie dodávky plynu.
 
 ### Príloha č. 64 k vyhláške č. 161/2019 Z. z.
 
